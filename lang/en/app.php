@@ -1,0 +1,118 @@
+<?php
+
+return [
+
+    // General
+    'app_name' => 'Integrated School Management System',
+    'welcome' => 'Welcome',
+    'dashboard' => 'Dashboard',
+    'home' => 'Home',
+    'save' => 'Save',
+    'cancel' => 'Cancel',
+    'edit' => 'Edit',
+    'delete' => 'Delete',
+    'search' => 'Search',
+    'actions' => 'Actions',
+    'status' => 'Status',
+    'active' => 'Active',
+    'inactive' => 'Inactive',
+
+    // Common fields
+    'programme' => 'Programme',
+    'attendance_session' => 'Attendance Session',
+    'code' => 'Code',
+    'name' => 'Name',
+    'short_name' => 'Short Name',
+    'description' => 'Description',
+    'logo' => 'Logo',
+    'email' => 'Email',
+    'phone' => 'Phone',
+    'website' => 'Website',
+    'address' => 'Address',
+    'timezone' => 'Timezone',
+    'currency' => 'Currency',
+    'default_language' => 'Default Language',
+    'supported_languages' => 'Supported Languages',
+    'main_campus' => 'Main Campus',
+    'sort_order' => 'Sort Order',
+    'start_time' => 'Start Time',
+    'end_time' => 'End Time',
+
+    // Table labels
+    'created_at' => 'Created At',
+    'updated_at' => 'Updated At',
+    'not_configured' => 'Not Configured',
+
+    // campus
+    'is_main' => 'Main Campus',
+
+    // Form sections
+    'institution_information' => 'Institution Information',
+    'contact_information' => 'Contact Information',
+    'regional_settings' => 'Regional Settings',
+
+    // Institution
+    'institution' => 'Institution',
+    'campus' => 'Campus',
+    'institution_setup' => 'Institution Setup',
+
+    // Academic programmes
+    'education_programmes' => 'Education Programmes',
+    'general_education' => 'General Education',
+    'islamic_education' => 'Islamic Education',
+
+    // Students
+    'student_name' => 'Student Name',
+    'student_id' => 'Student ID',
+    'admission' => 'Admission',
+    'admission_date' => 'Admission Date',
+    'student_management' => 'Student Management',
+    'students' => 'Students',
+    'student' => 'Student',
+    'guardians' => 'Guardians',
+    'guardian' => 'Guardian',
+    'student_information' => 'Student Information',
+    'guardian_information' => 'Guardian Information',
+    'student_code' => 'Student ID',
+    'name_en' => 'Name (English)',
+    'name_bn' => 'Name (Bangla)',
+    'date_of_birth' => 'Date of Birth',
+    'gender' => 'Gender',
+    'male' => 'Male',
+    'female' => 'Female',
+    'other' => 'Other',
+    'blood_group' => 'Blood Group',
+    'birth_registration_no' => 'Birth Registration Number',
+    'nationality' => 'Nationality',
+    'address_information' => 'Address Information',
+    'present_address' => 'Present Address',
+    'permanent_address' => 'Permanent Address',
+    'student_photo' => 'Student Photo',
+    'photo' => 'Photo',
+    'alternate_phone' => 'Alternate Phone',
+    'occupation' => 'Occupation',
+    'relationship' => 'Relationship',
+    'father' => 'Father',
+    'mother' => 'Mother',
+    'brother' => 'Brother',
+    'sister' => 'Sister',
+    'uncle' => 'Uncle',
+    'aunt' => 'Aunt',
+    'grandfather' => 'Grandfather',
+    'grandmother' => 'Grandmother',
+    'primary_guardian' => 'Primary Guardian',
+    'emergency_contact' => 'Emergency Contact',
+    'financially_responsible' => 'Financially Responsible',
+    'can_pickup' => 'Authorized to Pick Up',
+    'attach_guardian' => 'Attach Guardian',
+
+    // Attendance
+    'attendance' => 'Attendance',
+    'attendance_sessions' => 'Attendance Sessions',
+    'morning' => 'Morning',
+    'noon' => 'Noon',
+    'night' => 'Night',
+    'present' => 'Present',
+    'absent' => 'Absent',
+    'not_marked' => 'Not Marked',
+];

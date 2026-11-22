@@ -1,0 +1,118 @@
+<?php
+
+return [
+
+    // General
+    'app_name' => 'সমন্বিত স্কুল ম্যানেজমেন্ট সিস্টেম',
+    'welcome' => 'স্বাগতম',
+    'dashboard' => 'ড্যাশবোর্ড',
+    'home' => 'হোম',
+    'save' => 'সংরক্ষণ করুন',
+    'cancel' => 'বাতিল',
+    'edit' => 'সম্পাদনা',
+    'delete' => 'মুছে ফেলুন',
+    'search' => 'অনুসন্ধান',
+    'actions' => 'কার্যক্রম',
+    'status' => 'অবস্থা',
+    'active' => 'সক্রিয়',
+    'inactive' => 'নিষ্ক্রিয়',
+
+    // Common fields
+    'programme' => 'শিক্ষা কার্যক্রম',
+    'attendance_session' => 'উপস্থিতির সময়সূচি',
+    'code' => 'কোড',
+    'name' => 'নাম',
+    'short_name' => 'সংক্ষিপ্ত নাম',
+    'description' => 'বিবরণ',
+    'logo' => 'লোগো',
+    'email' => 'ইমেইল',
+    'phone' => 'ফোন',
+    'website' => 'ওয়েবসাইট',
+    'address' => 'ঠিকানা',
+    'timezone' => 'সময় অঞ্চল',
+    'currency' => 'মুদ্রা',
+    'default_language' => 'ডিফল্ট ভাষা',
+    'supported_languages' => 'সমর্থিত ভাষাসমূহ',
+    'main_campus' => 'প্রধান ক্যাম্পাস',
+    'sort_order' => 'ক্রম',
+    'start_time' => 'শুরুর সময়',
+    'end_time' => 'শেষের সময়',
+
+    //campus
+    'is_main' => 'প্রধান ক্যাম্পাস',
+
+    // Table labels
+    'created_at' => 'তৈরির তারিখ',
+    'updated_at' => 'সর্বশেষ হালনাগাদ',
+    'not_configured' => 'নির্ধারণ করা হয়নি',
+
+    // Form sections
+    'institution_information' => 'প্রতিষ্ঠানের তথ্য',
+    'contact_information' => 'যোগাযোগের তথ্য',
+    'regional_settings' => 'আঞ্চলিক সেটিংস',
+
+    // Institution
+    'institution' => 'প্রতিষ্ঠান',
+    'campus' => 'ক্যাম্পাস',
+    'institution_setup' => 'প্রতিষ্ঠান সেটআপ',
+
+    // Academic programmes
+    'education_programmes' => 'শিক্ষা কার্যক্রম',
+    'general_education' => 'সাধারণ শিক্ষা',
+    'islamic_education' => 'ইসলামি শিক্ষা',
+
+    // Students
+    'students' => 'শিক্ষার্থী',
+    'student_name' => 'শিক্ষার্থীর নাম',
+    'student_id' => 'শিক্ষার্থী আইডি',
+    'admission' => 'ভর্তি',
+    'admission_date' => 'ভর্তির তারিখ',
+    'student_management' => 'শিক্ষার্থী ব্যবস্থাপনা',
+    'student' => 'শিক্ষার্থী',
+    'guardians' => 'অভিভাবকগণ',
+    'guardian' => 'অভিভাবক',
+    'student_information' => 'শিক্ষার্থীর তথ্য',
+    'guardian_information' => 'অভিভাবকের তথ্য',
+    'student_code' => 'শিক্ষার্থী আইডি',
+    'name_en' => 'নাম (ইংরেজি)',
+    'name_bn' => 'নাম (বাংলা)',
+    'date_of_birth' => 'জন্ম তারিখ',
+    'gender' => 'লিঙ্গ',
+    'male' => 'পুরুষ',
+    'female' => 'মহিলা',
+    'other' => 'অন্যান্য',
+    'blood_group' => 'রক্তের গ্রুপ',
+    'birth_registration_no' => 'জন্ম নিবন্ধন নম্বর',
+    'nationality' => 'জাতীয়তা',
+    'address_information' => 'ঠিকানার তথ্য',
+    'present_address' => 'বর্তমান ঠিকানা',
+    'permanent_address' => 'স্থায়ী ঠিকানা',
+    'student_photo' => 'শিক্ষার্থীর ছবি',
+    'photo' => 'ছবি',
+    'alternate_phone' => 'বিকল্প ফোন নম্বর',
+    'occupation' => 'পেশা',
+    'relationship' => 'সম্পর্ক',
+    'father' => 'পিতা',
+    'mother' => 'মাতা',
+    'brother' => 'ভাই',
+    'sister' => 'বোন',
+    'uncle' => 'চাচা/মামা',
+    'aunt' => 'চাচী/খালা',
+    'grandfather' => 'দাদা/নানা',
+    'grandmother' => 'দাদী/নানী',
+    'primary_guardian' => 'প্রধান অভিভাবক',
+    'emergency_contact' => 'জরুরি যোগাযোগ',
+    'financially_responsible' => 'আর্থিক দায়িত্বপ্রাপ্ত',
+    'can_pickup' => 'শিক্ষার্থী নিয়ে যাওয়ার অনুমতি',
+    'attach_guardian' => 'অভিভাবক সংযুক্ত করুন',
+
+    // Attendance
+    'attendance' => 'উপস্থিতি',
+    'attendance_sessions' => 'উপস্থিতির সময়সূচি',
+    'morning' => 'সকাল',
+    'noon' => 'দুপুর',
+    'night' => 'রাত',
+    'present' => 'উপস্থিত',
+    'absent' => 'অনুপস্থিত',
+    'not_marked' => 'উপস্থিতি নেওয়া হয়নি',
+];
