@@ -9,6 +9,7 @@ use Illuminate\Support\Facades\Event;
 
 use App\Policies\UserPolicy;
 use Illuminate\Support\Facades\Gate;
+use Illuminate\Support\Facades\URL;
 
 use BezhanSalleh\LanguageSwitch\LanguageSwitch;
 use BezhanSalleh\LanguageSwitch\Events\LocaleChanged;
@@ -23,6 +24,11 @@ class AppServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+
+        if (config('app.env') === 'production') {
+            URL::forceScheme('https');
+        }
+        
         // Inside boot():
         Gate::policy(User::class, UserPolicy::class);
 
